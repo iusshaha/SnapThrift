@@ -1,0 +1,17 @@
+# SnapThrift database for your own computer: PostgreSQL 16 with pgvector.
+name: snapthrift
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: snapthrift
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres_local   # local use only
+    ports:
+      - "127.0.0.1:5433:5432"             # reachable only from this computer
+    volumes:
+      - data:/var/lib/postgresql/data
+      - ./sql:/docker-entrypoint-initdb.d:ro   # these files run once, in number order
+      - ./check:/check:ro
+volumes:
+  data:

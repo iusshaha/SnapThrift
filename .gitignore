@@ -1,0 +1,15 @@
+# Secrets. These must never go to GitHub.
+.env
+
+# Installed packages and built files. Everyone makes their own.
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+
+# Uploaded photos and files that only your computer needs
+/backend/photos/
+/backend/experiment/
+*.zip
+.DS_Store
