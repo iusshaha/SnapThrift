@@ -206,6 +206,16 @@ span.muted, .card .muted { font-size: 14px; line-height: 20px; }
 }
 .check input[aria-invalid='true'] { border: 2px solid var(--bad); }
 
+/* ---------- About page ---------- */
+.text { max-width: 880px; width: 100%; margin: 0 auto; }
+.text section { display: flex; flex-direction: column; gap: 8px; }
+.about { flex-direction: row; justify-content: space-between; gap: 56px; }
+.about > .text { margin: 0; max-width: 680px; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.lead { font: 600 20px/28px var(--heading); }
+.about-photos { flex: none; width: 452px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-content: start; }
+.about-photos img { aspect-ratio: 4/5; border-radius: 8px; }
+.about-photos img:nth-child(even) { transform: translateY(48px); }
+
 /* ---------- Smaller computers ---------- */
 @media (max-width: 1439px) {
   :root { --side: 40px; }
@@ -216,6 +226,7 @@ span.muted, .card .muted { font-size: 14px; line-height: 20px; }
 }
 @media (max-width: 1240px) {
   .header-links a:nth-child(2) { display: none; }
+  .about-photos { width: 380px; }
 }
 
 /* ---------- Tablets: the phone menu replaces the links in the header ---------- */
@@ -248,6 +259,8 @@ span.muted, .card .muted { font-size: 14px; line-height: 20px; }
   .auth-side { padding: 0; }
   .auth-side header { height: 64px; padding: 0 var(--side); display: flex; align-items: center; border-bottom: 1px solid var(--line); }
   .auth main { margin: 0 auto; padding: 48px 16px; }
+  .about { flex-direction: column; }
+  .about-photos { width: 100%; max-width: 480px; margin-bottom: 48px; }
 }
 
 /* ---------- Phones ---------- */

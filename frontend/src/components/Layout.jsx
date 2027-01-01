@@ -44,7 +44,7 @@ function Footer() {
         <p>A final year university project. No payment is taken.</p>
       </div>
       <nav aria-label="About">
-        <Later>About SnapThrift</Later>
+        <Link to="/about">About SnapThrift</Link>
         <Later>How visual search works</Later>
         <Later>Terms and conditions</Later>
         <Later>Privacy policy</Later>
