@@ -1,4 +1,5 @@
 import { Camera, Shirt } from 'lucide-react'
+import { Link } from 'react-router'
 import Later from '../components/Later.jsx'
 import Listings from '../components/Listings.jsx'
 import Picture from '../components/Picture.jsx'
@@ -26,7 +27,7 @@ function Hero() {
         <p>Take a photo of clothing you like and see similar secondhand pieces from sellers in Nepal.</p>
         <div className="hero-buttons">
           <Later className="button photo"><Camera size={20} aria-hidden="true" /> Search with a photo</Later>
-          <Later className="button on-dark">How it works</Later>
+          <Link className="button on-dark" to="/how-it-works">How it works</Link>
         </div>
         <p className="label">Or search with words</p>
         <SearchBox />
@@ -59,7 +60,7 @@ function Types() {
 function Steps() {
   return (
     <section>
-      <div className="between"><h2>How photo search works</h2><Later className="link">Read more</Later></div>
+      <div className="between"><h2>How photo search works</h2><Link className="link" to="/how-it-works">Read more</Link></div>
       <ol className="steps">
         <li>
           <div className="step-picture"><Picture name="my-photo" /></div>

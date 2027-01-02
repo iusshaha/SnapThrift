@@ -14,7 +14,7 @@ function Header() {
       <Logo />
       <nav className="header-links" aria-label="Main">
         <Later>Browse</Later>
-        <Later>How visual search works</Later>
+        <NavLink to="/how-it-works">How visual search works</NavLink>
       </nav>
       <div className="header-search"><SearchBox withPhoto /></div>
       {/* Wait until we know, so "Log in" does not flash for someone who is logged in */}
@@ -45,7 +45,7 @@ function Footer() {
       </div>
       <nav aria-label="About">
         <Link to="/about">About SnapThrift</Link>
-        <Later>How visual search works</Later>
+        <Link to="/how-it-works">How visual search works</Link>
         <Later>Terms and conditions</Later>
         <Later>Privacy policy</Later>
       </nav>
